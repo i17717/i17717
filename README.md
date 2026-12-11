@@ -25,6 +25,8 @@
 
 📌 I'm a Software Engineer, IT Support & Linux Administrator. Most of my work happens in the shell, which is why you often see me using terminal-based tools. In my spare time, I enjoy writing stories, playing the piano, and doing other entertaining stuff.
 
+💪 I'm currently working on improving my skills
+
 ## 🛠️ Languages and Tools I use
 
 <!-- <p align="left"> -->

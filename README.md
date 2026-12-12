@@ -11,7 +11,7 @@
 
 <!-- <h4 align="center">
 
-`Git Contributor` | `Rust Developer`
+ `Rust Developer` | `Git Maintainer`
 
 </h4> -->
 
@@ -23,7 +23,7 @@
 
 <br/>
 
-📌 I'm a Software Engineer, IT Support & Linux Administrator. Most of my work happens in the shell, which is why you often see me using terminal-based tools. In my spare time, I enjoy writing stories, playing the piano, and doing other entertaining stuff.
+📌 I'm a Software Engineer, IT Support & Linux Administrator. Most of my work happens in the shell, which is why you often see me using terminal-based tools. In my spare time, I write stories, play the piano, and do other entertaining stuff.
 
 💪 I'm currently working on improving my skills
 
